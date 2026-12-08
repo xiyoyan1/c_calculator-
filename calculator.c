@@ -381,7 +381,6 @@ void calculatorPressSign(CalculatorState *calc)
     toggleSign(calc->display);
 }
 
-
 // ========================================
 // PERCENTAGE BUTTON
 // ========================================
